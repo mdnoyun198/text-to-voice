@@ -1,19 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import {
-  ArrowDownLeft,
-  ArrowUpRight,
-  CalendarDays,
-  Check,
-  CreditCard,
-  Lock,
-  Mail,
-  Pencil,
-  UserRound,
-  Wallet,
-  X,
-} from "lucide-react";
+import {ArrowDownLeft,ArrowUpRight,CalendarDays,Check,CreditCard,Lock,Mail,Pencil,UserRound,Wallet,X,} from "lucide-react";
 
 // Hardcoded for now – will come from backend later
 const initialUser = {
@@ -76,11 +64,12 @@ function Profile() {
 
       {/* Profile summary */}
       <section className="flex flex-col gap-5 rounded-2xl border border-theme-border bg-white p-5 sm:flex-row sm:items-center md:p-6">
+     
         <div className="relative w-fit">
-          <div className="flex size-20 items-center justify-center rounded-2xl bg-gradient-to-br from-theme to-indigo-600 text-3xl font-semibold text-white">
+          <div className="flex size-20 items-center justify-center rounded-full bg-linear-to-br from-theme to-indigo-600 text-3xl font-semibold text-white">
             {user.name.charAt(0).toUpperCase()}
           </div>
-          <span className="absolute -bottom-1 -right-1 size-4 rounded-full border-2 border-white bg-emerald-500" />
+         
         </div>
 
         <div className="min-w-0 flex-1">
@@ -175,7 +164,7 @@ function Profile() {
                 <button
                   type="button"
                   onClick={saveDetails}
-                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-theme to-indigo-600 px-5 py-2.5 text-sm font-medium text-white shadow-md shadow-theme/30 transition hover:opacity-90"
+                  className="inline-flex items-center gap-2 rounded-xl bg-linear-to-r from-theme to-indigo-600 px-5 py-2.5 text-sm font-medium text-white shadow-md shadow-theme/30 transition hover:opacity-90"
                 >
                   <Check className="size-4" />
                   Save changes
@@ -227,7 +216,7 @@ function Profile() {
         {/* Right column: balance + deposit */}
         <div className="flex flex-col gap-6 lg:sticky lg:top-24 lg:self-start">
           {/* Balance */}
-          <section className="rounded-2xl bg-gradient-to-br from-theme to-indigo-700 p-5 text-white shadow-lg shadow-theme/30 md:p-6">
+          <section className="rounded-2xl bg-linear-to-br from-theme to-indigo-700 p-5 text-white shadow-lg shadow-theme/30 md:p-6">
             <div className="flex items-center gap-2 text-sm text-white/80">
               <Wallet className="size-4" />
               Available balance
@@ -297,7 +286,7 @@ function Profile() {
             <button
               type="button"
               disabled={!validAmount}
-              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-theme to-indigo-600 px-5 py-3 text-sm font-medium text-white shadow-md shadow-theme/30 transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 disabled:shadow-none"
+              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-linear-to-r from-theme to-indigo-600 px-5 py-3 text-sm font-medium text-white shadow-md shadow-theme/30 transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 disabled:shadow-none"
             >
               <CreditCard className="size-4" />
               {validAmount ? `Pay ${money(amount as number)}` : "Pay"}
