@@ -1,5 +1,4 @@
-import React from "react";
-import Link from "next/link";
+
 import { ArrowRight } from "lucide-react";
 
 const plans = [
@@ -31,19 +30,17 @@ const plans = [
 
 function Pricing() {
   return (
-    <section
-      id="pricing"
-      className="w-full sm:py-0"
-    >
+    <section id="pricing" className="w-full">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-        {/* Header */}
+
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div className="space-y-2 max-w-2xl">
             <span className="text-xs sm:text-sm font-medium text-theme">
-              Wallet &amp; Pay-Per-Voice Pricing
+              Wallet & Pay-Per-Voice Pricing
             </span>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">
-              Deposit Dollars, Pay Per Generated Voice
+            <h2 className="text-3xl font-bold flex flex-col lg:flex-row ">
+             <span>Deposit Dollars, Pay Per</span>
+             <span>Generated Voice</span>  
             </h2>
             <p className="text-sm sm:text-base text-theme-gray">
               Add balance to your wallet and generate voices one by one. Every
@@ -53,7 +50,7 @@ function Pricing() {
           </div>
 
           {/* Live Sample Balance Box */}
-          <div className="rounded-2xl border border-theme-border px-5 py-3.5 flex items-center justify-between md:justify-end gap-6">
+          <div className="rounded-2xl border border-theme-border px-5 py-3.5 flex items-center justify-between md:justify-end gap-6 w-full max-w-70">
             <div>
               <span className="text-xs text-theme-gray block">
                 Total Balance
@@ -76,8 +73,8 @@ function Pricing() {
           {plans.map((plan) => (
             <div
               key={plan.name}
-              className="rounded-2xl border border-theme-border p-6 flex flex-col justify-between gap-6"
-            >
+              className="rounded-2xl border border-theme-border p-6 flex flex-col justify-between gap-6">
+
               <div className="space-y-4">
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="text-lg font-semibold">{plan.name}</h3>
@@ -113,16 +110,13 @@ function Pricing() {
                     </span>
                   </div>
                 </div>
+
               </div>
 
               <button
                 type="button"
-                style={{
-                  backgroundImage:
-                    "linear-gradient(to right, var(--theme-color), #4f46e5)",
-                }}
-                className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl text-background text-sm font-semibold cursor-pointer"
-              >
+                style={{ backgroundImage: "linear-gradient(to right, var(--theme-color), #4f46e5)", }}
+                className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl text-background text-sm font-semibold cursor-pointer">
                 <span>Deposit {plan.deposit}</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
@@ -130,7 +124,7 @@ function Pricing() {
           ))}
         </div>
 
-        
+
       </div>
     </section>
   );

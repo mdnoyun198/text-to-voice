@@ -1,10 +1,10 @@
-import React from 'react'
+import CreateVoice from "@/components/CreateVoice"
 
 function page() {
   return (
-    <div>
-      
-    </div>
+    <main>
+      <CreateVoice />
+    </main>
   )
 }
 

@@ -23,13 +23,13 @@ const Navbar = () => {
                         <div className="flex items-center space-x-6 ml-4">
                             <Link
                                 href="#features"
-                                className=" text-(--theme-gray) cursor-pointer">
+                                className=" text-theme-gray cursor-pointer">
                                 Features
                             </Link>
 
                             <Link
                                 href="#pricing"
-                                className="text-(--theme-gray) cursor-pointer">
+                                className="text-theme-gray cursor-pointer">
                                 Pricing
                             </Link>
 
@@ -38,11 +38,11 @@ const Navbar = () => {
 
 
                     {/* Auth Buttons */}
-                    <div className="hidden md:flex items-center gap-3 sm:gap-4 ">
+                    <div className="hidden sm:flex items-center gap-3 sm:gap-4 ">
                         <Link
                             href='/signup'
                             type="button"
-                            className="text-(--theme-gray)  duration-200 px-4 py-2 rounded-2xl"
+                            className="text-theme-gray  duration-200 px-4 py-2 rounded-2xl"
                         >
                             Sign in
                         </Link>
@@ -50,7 +50,7 @@ const Navbar = () => {
                         <Link
                             href='/login'
                             type="button"
-                            className="py-3 px-4 rounded-xl bg-(--theme-color) text-white flex flex-row gap-1 justify-center items-center cursor-pointer">
+                            className="py-3 px-4 rounded-xl bg-theme text-white flex flex-row gap-1 justify-center items-center cursor-pointer">
 
                             <span className="relative">Get Started</span>
                             <ArrowRight />
@@ -61,11 +61,11 @@ const Navbar = () => {
                 </nav>
 
                 {/* Mobile Quick Anchor Links */}
-                <div className="flex md:hidden items-center gap-5 p-2 border-t border-gray-100 text-sm">
+                <div className="flex sm:hidden items-center gap-5 py-2 border-t border-gray-100 text-sm">
                     <Link
                         href='/signup'
                         type="button"
-                        className="text-(--theme-gray)  duration-200 px-4 py-2 rounded-2xl"
+                        className="text-theme-gray  duration-200 px-0 py-2 rounded-2xl"
                     >
                         Sign in
                     </Link>
@@ -73,7 +73,7 @@ const Navbar = () => {
                     <Link
                         href='/login'
                         type="button"
-                        className="py-3 px-4 rounded-xl bg-(--theme-color) text-white flex flex-row gap-1 justify-center items-center cursor-pointer">
+                        className="py-3 px-4 rounded-xl bg-theme text-white flex flex-row gap-1 justify-center items-center cursor-pointer">
 
                         <span className="relative">Get Started</span>
                         <ArrowRight />
