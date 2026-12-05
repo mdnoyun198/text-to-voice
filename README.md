@@ -2,7 +2,7 @@
 
 > **All Rights Reserved.** © 2026 PromptToVoice. All rights reserved. Unauthorized copying, modification, distribution, or public publishing of this project is strictly prohibited without prior written permission. Full licensing terms are available in the `LICENSE` file.
 
-[![View License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)](./LICENSE)
+[![View License](https://github.com/mdnoyun198/text-to-voice?tab=License-1-ov-file)](./LICENSE)
 
 ---
 
