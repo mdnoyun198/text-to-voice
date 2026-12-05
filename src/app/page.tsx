@@ -5,14 +5,14 @@ import Footer from "@/components/home/Footer";
 
 export default function Home() {
   return (
-    <div className="flex flex-col gap-8">
+    <main className="flex flex-col gap-8">
 
       <Nvbar />
       <Features />
       <Pricing />
       <Footer />
 
-    </div>
+    </main>
 
   );
 }
