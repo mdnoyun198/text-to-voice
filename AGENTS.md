@@ -36,3 +36,28 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+## Project Overview
+
+- **PromptToVoice** is a Next.js AI prompt-to-voice platform where users generate natural voice audio from text prompts for business or personal use, manage wallet credits/payments, and handle account workflows.
+
+## Styling & Design Tokens
+
+- Always use existing custom CSS variables and Tailwind v4 `@theme inline` tokens defined in global CSS rather than introducing ad-hoc hardcoded hex colors or arbitrary duplicate tokens.
+- Available custom variables and theme tokens include:
+  - CSS variables: `--background`, `--foreground`, `--theme-color`, `--theme-gray`, `--theme-border`
+  - `@theme inline` color tokens: `--color-background` (`bg-background`, `text-background`), `--color-foreground` (`bg-foreground`, `text-foreground`), `--color-theme` (`bg-theme`, `text-theme`, `border-theme`, `outline-theme`), `--color-theme-gray` (`bg-theme-gray`, `text-theme-gray`, `border-theme-gray`), `--color-theme-border` (`border-theme-border`, `bg-theme-border`, `text-theme-border`)
+  - Breakpoint token: `--breakpoint-xs` (`xs:`)
+  - Font tokens: `--font-sans` (`font-sans`), `--font-mono` (`font-mono`)
+
+## Strict Scope & File Editing Rules
+
+- Work **only** inside the exact file(s) and component(s) explicitly requested by the user. Do not touch, refactor, or modify any other files or unrelated components.
+- Never edit multiple files at once unless the user explicitly grants permission to edit multiple files simultaneously.
+
+## Work Type Separation (Frontend, Backend, Animation)
+
+- Before starting any task, confirm which work category was requested: **Frontend**, **Backend**, or **Animation**.
+- **Frontend**: Layout, structure, typography, styling/UI fixes, and static/non-animated UI presentation only. When asked for frontend or UI fixes only, fix only the UI and do **not** add hover effects, animations, scaling, or backend logic.
+- **Backend**: Server routes, APIs, database queries, authentication, payments, and server-side logic only. Do not bundle unwanted UI or animation changes into backend tasks.
+- **Animation**: Hover effects, transitions, keyframe/motion animations, scaling, and interactive motion states only. Keep animation changes isolated to what was requested under animation.

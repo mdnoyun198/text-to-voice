@@ -2,7 +2,7 @@
 
 > **All Rights Reserved.** © 2026 PromptToVoice. All rights reserved. Unauthorized copying, modification, distribution, or public publishing of this project is strictly prohibited without prior written permission. Full licensing terms are available in the `LICENSE` file.
 
-[![View License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)](?tab=License-1-ov-file)
+[![View License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)](./LICENSE)
 
 ---
 
@@ -48,26 +48,26 @@ Create a `.env` (or `.env.local`) file in the root directory of the project and 
 # Database
 MONGO_DB_URL=
 
-# Auth (Sign Up & Google OAuth)
+# OTP & Email Marketing Business Mail
+SENDING_EMAIL=
+SENDING_EMAIL_PASSWORD=
+
+# Payment Received (Stripe)
+STRIPE_SECRET_KEY=
+STRIPE_WEBHOOK_SECRET=
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=
+
+# Auth (Sign Up & Google OAuth)?optional
 AUTH_URL=
 AUTH_SECRET=
 AUTH_GOOGLE_ID=
 AUTH_GOOGLE_SECRET=
 NEXT_PUBLIC_GOOGLE_CLIENT_ID=
 
-# OTP & Email Marketing Business Mail
-SENDING_EMAIL=
-SENDING_EMAIL_PASSWORD=
-
-# Storage & Profile Picture (Cloudinary)
-NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME=
-NEXT_PUBLIC_CLOUDINARY_API_KEY=
+# Storage & Profile Picture (Cloudinary)?optional
 CLOUDINARY_API_SECRET=
-
-# Payment Received (Stripe)
-NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=
-STRIPE_SECRET_KEY=
-STRIPE_WEBHOOK_SECRET=
+NEXT_PUBLIC_CLOUDINARY_API_KEY=
+NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME=
 
 ```
 
