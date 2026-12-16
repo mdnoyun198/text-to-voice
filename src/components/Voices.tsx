@@ -2,22 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import {
-  AudioLines,
-  Baby,
-  Clock,
-  Download,
-  Ghost,
-  Pause,
-  Play,
-  Plus,
-  Search,
-  Trash2,
-  User,
-  UserRound,
-  X,
-  type LucideIcon,
-} from "lucide-react";
+import {AudioLines,Baby,Clock,Download,Ghost,Pause,Play,Plus,Search,Trash2,User,UserRound,X,type LucideIcon,} from "lucide-react";
 
 type Voice = {
   id: number;
@@ -138,7 +123,7 @@ function Voices() {
         </div>
         <Link
           href="/create-voice"
-          className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-theme to-indigo-600 px-5 py-2.5 text-sm font-medium text-white shadow-md shadow-theme/30 transition hover:opacity-90"
+          className="inline-flex items-center gap-2 rounded-xl bg-linear-to-r from-theme to-indigo-600 px-5 py-2.5 text-sm font-medium text-white shadow-md shadow-theme/30 transition hover:opacity-90"
         >
           <Plus className="size-4" />
           New voice
@@ -223,7 +208,7 @@ function Voices() {
                     aria-label={playing ? "Pause" : "Play"}
                     className={`flex size-12 shrink-0 items-center justify-center rounded-xl transition ${
                       playing
-                        ? "bg-gradient-to-br from-theme to-indigo-600 text-white shadow-md shadow-theme/30"
+                        ? "bg-linear-to-br from-theme to-indigo-600 text-white shadow-md shadow-theme/30"
                         : "bg-theme/10 text-theme hover:bg-theme/20"
                     }`}
                   >

@@ -41,7 +41,7 @@ function Navbar({ collapsed }: { collapsed: boolean }) {
                 key={href}
                 href={href}
                 title={label}
-                className={`flex flex-col xl:flex-row items-center gap-3 rounded-xl border px-3 py-2.5 xl:py-3.5 text-sm transition ${collapsed ? "justify-center" : ""
+                className={`flex flex-col xl:flex-row items-center gap-3 rounded-xl border px-3 py-2.5 xl:py-3.5 text-sm transition ${collapsed ? "justify-center bg-transparent px-4 border-0" : ""
                   } ${active
                     ? "border-theme/20 bg-theme/10 font-medium text-theme"
                     : "border-transparent text-theme-gray hover:bg-theme/5 hover:text-theme"

@@ -14,6 +14,8 @@ function CreateVoice() {
     text: ''
   })
 
+  console.log(formData)
+
   return (
     <div className="mx-auto w-full max-w-6xl">
       {/* Header */}
@@ -31,11 +33,11 @@ function CreateVoice() {
 
         <div className="flex flex-col gap-6">
 
-          <VoiceType active={formData.voice} setActive={(value) => setFormData((e) => ({ ...formData, voice: value as VoiceTypeOption }))} />
+          <VoiceType isSelect={formData.voice} onChange={(value) => setFormData((e) => ({ ...formData, voice: value as VoiceTypeOption }))} />
 
-          <ToneType />
+          <ToneType isSelect={formData.tone} onCanage={(value) => setFormData({ ...formData, tone: value as VoiceToneOption })} />
 
-          <TextBox />
+          <TextBox onCanage={(value) => setFormData({ ...formData, text: value })} />
 
         </div>
 

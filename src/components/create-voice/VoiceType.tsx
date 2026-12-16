@@ -10,11 +10,11 @@ type Option = {
 };
 
 type VoiceTypeProps = {
-    active: string;
-    setActive: (value: string) => void;
+    isSelect: string;
+    onChange: (value: string) => void;
 };
 
-function VoiceType({ active, setActive }: VoiceTypeProps) {
+function VoiceType({ isSelect, onChange }: VoiceTypeProps) {
 
     const voiceTypes: Option[] = [
         { value: "Male", hint: "Deep & clear", icon: User },
@@ -45,9 +45,9 @@ function VoiceType({ active, setActive }: VoiceTypeProps) {
                             key={index}
                             type="button"
                             role="radio"
-                            aria-checked={active === item.value}
-                            onClick={() => setActive(item.value)}
-                            className={`flex flex-col items-center gap-2 rounded-xl border px-3 py-4 text-center transition ${active === item.value ? "border-theme/30 bg-theme/10 text-theme" : "border-theme-border text-theme-gray hover:border-theme/30 hover:bg-theme/5 hover:text-theme"}`}>
+                            aria-checked={isSelect === item.value}
+                            onClick={() => onChange(item.value)}
+                            className={`flex flex-col items-center gap-2 rounded-xl border px-3 py-4 text-center transition ${isSelect === item.value ? "border-theme/30 bg-theme/10 text-theme" : "border-theme-border text-theme-gray hover:border-theme/30 hover:bg-theme/5 hover:text-theme"}`}>
                             <Icon className="size-6" />
                             <span className="text-sm font-medium">{item.value}</span>
                             <span className="text-xs opacity-80">{item.hint}</span>

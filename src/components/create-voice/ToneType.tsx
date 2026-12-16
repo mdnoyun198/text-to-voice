@@ -8,7 +8,14 @@ type Option = {
 
 };
 
-function ToneType() {
+type ToneTypeProps = {
+
+    isSelect: string;
+    onCanage: (value: string) => void;
+
+}
+
+function ToneType({ isSelect, onCanage }: ToneTypeProps) {
 
     const tones: Option[] = [
         { value: "Friendly", hint: "Warm and welcoming" },
@@ -19,7 +26,6 @@ function ToneType() {
         { value: "Storyteller", hint: "Expressive narration" },
     ];
 
-    const [active, setActive] = useState('Friendly')
 
     return (
         <section className="rounded-2xl border border-theme-border bg-white p-5 md:p-6">
@@ -39,9 +45,9 @@ function ToneType() {
                             key={index}
                             type="button"
                             role="radio"
-                            aria-checked={active === item.value}
-                            onClick={() => setActive(item.value)}
-                            className={`rounded-xl border px-4 py-3 text-left transition ${active === item.value ? "border-theme/30 bg-theme/10 text-theme" : "border-theme-border text-theme-gray hover:border-theme/30 hover:bg-theme/5 hover:text-theme"}`}>
+                            aria-checked={isSelect === item.value}
+                            onClick={() => onCanage(item.value)}
+                            className={`rounded-xl border px-4 py-3 text-left transition ${isSelect === item.value ? "border-theme/30 bg-theme/10 text-theme" : "border-theme-border text-theme-gray hover:border-theme/30 hover:bg-theme/5 hover:text-theme"}`}>
                             <span className="block text-sm font-medium">{item.value}</span>
                             <span className="block text-xs opacity-80">{item.hint}</span>
                         </button>

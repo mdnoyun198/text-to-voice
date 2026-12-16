@@ -1,6 +1,10 @@
 import { ClipboardPaste, Trash2, Clock } from 'lucide-react'
 
-function TextBox() {
+type TextBoxProps = {
+    onCanage: (value: string) => void;
+}
+
+function TextBox({ onCanage }: TextBoxProps) {
     return (
         <section className="rounded-2xl border border-theme-border bg-white p-5 md:p-6">
             <div className="flex flex-wrap items-start justify-between gap-3">
@@ -29,6 +33,7 @@ function TextBox() {
                 placeholder="Paste or write your script here..."
                 rows={9}
                 className="mt-4 w-full resize-y rounded-xl border border-theme-border p-4 text-sm leading-relaxed outline-0"
+                onChange={(e) => { onCanage(e.target.value) }}
             />
 
             <div className="mt-3">
